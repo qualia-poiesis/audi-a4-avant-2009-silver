@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 480192,
-    "path": "\\\\?\\C:\\github\\poiesis\\audi-a4-avant-2009-silver\\dist\\audi-a4-avant-2009-silver.10d",
+    "path": "\\/?/<workspace>/poiesis\\touring-estate-wagon-2009-silver/dist\\touring-estate-wagon-2009-silver.10d",
     "sha256": "062aed4179b0e98e94d2d87d17fb022272723c2123a8fbcb45a5f93ccfc6b912"
   },
   "textures": {

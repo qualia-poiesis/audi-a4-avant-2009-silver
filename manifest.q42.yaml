@@ -1,39 +1,76 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/audi-a4-avant-2009-silver"
-"@type": "poiesis:EngineeredArtefactTwin"
-name: "audi-a4-avant-2009-silver"
-slug: "audi-a4-avant-2009-silver"
-title: "2009 Audi A4 Avant ice silver"
-domain: "made_world"
-fiction: true
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/touring-estate-wagon-2009-silver
+'@type': poiesis:EngineeredArtefactTwin
+name: touring-estate-wagon-2009-silver
+slug: touring-estate-wagon-2009-silver
+title: 2009 Silver Touring Estate Wagon
+domain: made_world
+asset_class: vehicle
+fiction: false
 export_ai_tools: true
-dcterms:title: "2009 Audi A4 Avant ice silver"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: 2009 Silver Touring Estate Wagon
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "tyre_contact_ground_plane_and_painted_steel_continuum_m64"
-  L1: "skl2_eighteen_joint_ackermann_door_and_tailgate_tree"
-  L2: "tyre_contact_and_suspension_sag_mrp1"
-  L3: "metallic_paint_glass_and_elastomer_bsdf"
-  L4: "cabin_service_and_12v_bus_hygiene"
-  L5: "gtop_driver_companion_cargo_rack_and_hitch_sockets"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_vehicle_emf_coupling"
+  L0: tyre_contact_ground_plane_m64
+  L1: skl2_ackermann_wheel_door_tailgate_tree
+  L2: tyre_squash_and_suspension_jounce
+  L3: clearcoat_paint_laminated_glass_elastomer
+  L4: cabin_ergonomics_and_12v_bus_safety
+  L5: hitch_roof_rack_and_charging_sockets
+  L6_QuantumPhysics: principled_bsdf_clearcoat_and_vehicle_emf
 artifacts:
-  hmc: "dist/audi-a4-avant-2009-silver.hmc"
-  primary_10d: "dist/audi-a4-avant-2009-silver-pbr.10d"
-  gtop_q42: "dist/audi-a4-avant-2009-silver-gtop.q42"
-  lore_q42: "dist/artefact.q42"
-  index_q42: "dist/index.q42"
+  hmc: dist/touring-estate-wagon-2009-silver.hmc
+  primary_10d: dist/touring-estate-wagon-2009-silver-pbr.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/touring-estate-wagon-2009-silver-film-h5.10d
+  - dist/derivatives/touring-estate-wagon-2009-silver-game-h4-slim.10d
+  - dist/derivatives/touring-estate-wagon-2009-silver-cartoon.10d
+  gtop_cborld: dist/touring-estate-wagon-2009-silver.gtop.cborld
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:9e95b194f5b1cb119eb83ca6bd060b0dd6776664f573844a67dd36739d1e6ea6"
-  pre_upgrade_sha256: "9e95b194f5b1cb119eb83ca6bd060b0dd6776664f573844a67dd36739d1e6ea6"
+  was_derived_from: urn:sha256:9e95b194f5b1cb119eb83ca6bd060b0dd6776664f573844a67dd36739d1e6ea6
+  pre_upgrade_sha256: 9e95b194f5b1cb119eb83ca6bd060b0dd6776664f573844a67dd36739d1e6ea6
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -1.025
+  - 0.0
+  - -2.44
+  aabb_max_m:
+  - 1.025
+  - 1.5009
+  - 2.44
+  coordinate_frame: right_handed_y_up_meters

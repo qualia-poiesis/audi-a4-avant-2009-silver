@@ -1,7 +1,7 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix made: <urn:qualia:made:> .
-@prefix design: <urn:qualia:design:audi-a4-avant-2009-silver:> .
+@prefix design: <urn:qualia:design:touring-estate-wagon-2009-silver:> .
 
 design:ArtefactShape a sh:NodeShape ;
     sh:targetNode design:rev1 ;

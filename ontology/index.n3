@@ -1,12 +1,18 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/audi-a4-avant-2009-silver> a poiesis:EngineeredArtefactTwin ;
-    dct:title "2009 Audi A4 Avant ice silver" ;
+<https://ns.civics.au/entities/touring-estate-wagon-2009-silver> a poiesis:EngineeredArtefactTwin ;
+    dct:title "2009 Silver Touring Estate Wagon" ;
     dct:creator "Timothy Charles Holborn" ;
     dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-    qualia:stratumL0 "tyre_contact_ground_plane_and_painted_steel_continuum_m64" ;
-    qualia:stratumL1 "skl2_eighteen_joint_ackermann_door_and_tailgate_tree" ;
-    qualia:stratumL2 "tyre_contact_and_suspension_sag_mrp1" ;
-    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_vehicle_emf_coupling" .
+    qualia:assetClass "vehicle" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "tyre_contact_ground_plane_m64" ;
+    qualia:stratumL1 "skl2_ackermann_wheel_door_tailgate_tree" ;
+    qualia:stratumL2 "tyre_squash_and_suspension_jounce" ;
+    qualia:stratumL3 "clearcoat_paint_laminated_glass_elastomer" ;
+    qualia:stratumL4 "cabin_ergonomics_and_12v_bus_safety" ;
+    qualia:stratumL5 "hitch_roof_rack_and_charging_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_clearcoat_and_vehicle_emf" .
