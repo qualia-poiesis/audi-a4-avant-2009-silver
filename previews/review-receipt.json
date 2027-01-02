@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1439040,
-    "path": "\\\\?\\C:\\github\\poiesis\\touring-estate-wagon-2009-silver\\dist\\touring-estate-wagon-2009-silver-pbr.10d",
+    "path": "touring-estate-wagon-2009-silver/dist/touring-estate-wagon-2009-silver-pbr.10d",
     "sha256": "725e953914c86cb06e4e28344c48e0828497b3d1bd8d8fe2aa85e1f2d9c6efd7"
   },
   "textures": {
     "asset_key": "outputs/touring-estate-wagon-2009-silver-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\poiesis\\touring-estate-wagon-2009-silver\\dist\\touring-estate-wagon-2009-silver.hmc",
+    "hmc_path": "touring-estate-wagon-2009-silver/dist/touring-estate-wagon-2009-silver.hmc",
     "hmc_sha256": "425fe1ea2b689bcedacafcc0abb9060e19ec609d951788353489ebc62c2db81c",
     "requested": 2,
     "resident": 2
