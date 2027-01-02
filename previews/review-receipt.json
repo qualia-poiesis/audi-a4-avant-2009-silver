@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.2052135467529297,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1439040,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_touring-estate-wagon-2009-silver_wtzwo5a8\\touring-estate-wagon-2009-silver-pbr.10d",
+    "path": "\\\\?\\C:\\github\\poiesis\\touring-estate-wagon-2009-silver\\dist\\touring-estate-wagon-2009-silver-pbr.10d",
     "sha256": "725e953914c86cb06e4e28344c48e0828497b3d1bd8d8fe2aa85e1f2d9c6efd7"
   },
   "textures": {
     "asset_key": "outputs/touring-estate-wagon-2009-silver-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_touring-estate-wagon-2009-silver_wtzwo5a8\\stage\\touring-estate-wagon-2009-silver.hmc",
-    "hmc_sha256": "06a49d686e7de20494e0b3a05a300305b1728b3c2e7a4c894ef4aede8f08d7bd",
+    "hmc_path": "C:\\github\\poiesis\\touring-estate-wagon-2009-silver\\dist\\touring-estate-wagon-2009-silver.hmc",
+    "hmc_sha256": "425fe1ea2b689bcedacafcc0abb9060e19ec609d951788353489ebc62c2db81c",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4948666,
+      "bytes": 722751,
       "camera_distance_applied": 3.2052135467529297,
       "camera_distance_requested": 3.2052135467529297,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d10e25e5d104f03cd78f272b7540364d859de110230bdac39edb1a000f49c557",
-      "width": 2048
+      "height": 768,
+      "sha256": "afc51131cdc959b3717a4b3ab3a406637fef0366d96be364e28486651e36ebc6",
+      "width": 768
     },
     {
-      "bytes": 4911162,
+      "bytes": 715707,
       "camera_distance_applied": 3.2052135467529297,
       "camera_distance_requested": 3.2052135467529297,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "b5d39ca881574a89493220265cf230aaee4cc7b338908dc7f4f866fddfd213c4",
-      "width": 2048
+      "height": 768,
+      "sha256": "7ee68d6dcb12ff131d008693ff039cb8ad2b96b93b2fc5129129148e94a541ed",
+      "width": 768
     },
     {
-      "bytes": 4826185,
+      "bytes": 694952,
       "camera_distance_applied": 3.2052135467529297,
       "camera_distance_requested": 3.2052135467529297,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "05648940dd0ba070c00646d7a94b24f1cf51f60736261760bb2a304ce463a192",
-      "width": 2048
+      "height": 768,
+      "sha256": "7c35c34bd5fe8f048fbe74632b362fc7c05ca9a580af73702bbceb7a337cea3b",
+      "width": 768
     }
   ]
 }
